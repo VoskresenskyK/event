@@ -31,7 +31,7 @@ export class GameField {
     for (let i = 0; i < this.size * this.size; i++) {
       const cell = document.createElement("div");
       cell.classList.add("cell");
-      this.container.appendChild(cell);
+      this.container.append(cell);
       this.cells.push(cell);
     }
 
